@@ -44,9 +44,13 @@ The user signs up, logs into the webpage, and sees the options to analyze, summa
 * JavaScript
 * Node.js
 * Express.js
-* IBM Watson API
-* Google Cloud API
-* Various other APIs
+* MongoDB
+* IBM Watson Natural Language Classifier, Natural Language Understanding, Tone Analyzer, Language Translator, and Text to Speech
+* WebKnox Text-Processing, Words, 
+* Google Cloud Natural Language
+* Microsoft Azure
+* Traitify
+* Aylien
 
 ## Planning
 - Week One
