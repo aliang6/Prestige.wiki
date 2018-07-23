@@ -1,4 +1,4 @@
-#Veritas
+# Veritas
 Analyze, summarize, and translate articles or personal essays. Receive bias reports for articles and suggestions for corrections for personal writing.
 
 ## Audience
