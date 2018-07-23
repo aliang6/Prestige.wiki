@@ -1,11 +1,11 @@
 # Veritas
-Analyze, summarize, and translate articles or personal essays. Receive bias reports for articles and suggestions for corrections for personal writing.
+Analyze articles and receive legitimacy reports and succinct summaries of articles. If too biased, articles with more objective views can be suggested.
 
 ## Audience
-People who want to analyze, summarize, or translate text. Useful for readers checking for article bias, writers checking for spelling errors, and readers who want to read articles in their main language.
+People who want to analyze, summarize, or translate text. Useful for readers or writers checking for article bias or legitimacy and readers who want to read articles in their main language.
 
 ## Experience
-The user signs up, logs into the webpage, and sees the options to analyze, summarize, or translate. Clicking one will allow them to input text or urls with options to refine their intentions. They then press a button to analyze their inputs and are returned with understandable and visually appealing results. They can save their results
+The user signs up, logs into the webpage, and sees the options to analyze, summarize, or translate. Clicking one will allow them to input text or urls with options to refine their intentions. They then press a button to analyze their inputs and are returned with understandable and visually appealing results. They can save their results which will be used to recommend articles that may be of potential interest in the future.
 
 # Technical
 ## Models
@@ -23,16 +23,23 @@ The user signs up, logs into the webpage, and sees the options to analyze, summa
 
 ## Routes
 - Index/Home
-  - GET <span></span>www.gitsearch.com/
+  - GET <span></span>www.veritas.com/
+- Signup
+  - GET <span></span>www.veritas.com/signup
+  - POST <span></span>www.veritas.com/signup
+- Login
+  - GET <span></span>www.veritas.com/login
+  - POST <span></span>www.veritas.com/login
 - Result
-  - GET <span></span>www.gitsearch.com/result
-  - POST <span></span>www.gitsearch.com/results
+  - GET <span></span>www.veritas.com/result
+  - POST <span></span>www.veritas.com/results
+- Past Searches
+  - GET <span></span>www.veritas.com/
 
 ## Features
-- Input for Text and Links
-- Filters for Intentions
-- Results Page with Analysis, Summary, or Translation
-- Grammar and spelling check
+- Input for text and links
+- Filters for intentions
+- Results page with analysis, summary, or translation
 - Option to see current trending news/topics
 
 ## Languages
