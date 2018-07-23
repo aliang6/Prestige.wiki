@@ -1,8 +1,8 @@
 # Veritas
-Analyze articles and receive legitimacy reports and succinct summaries of articles. If too biased, articles with more objective views can be suggested.
+Analyze articles and receive legitimacy reports and succinct summaries.
 
 ## Audience
-People who want to analyze, summarize, or translate text. Useful for readers or writers checking for article bias or legitimacy and readers who want to read articles in their main language.
+People who want to analyze and/or summarize text. Useful for writers checking for article bias or readers checking for the legitimacy of an article on a website.
 
 ## Experience
 The user signs up, logs into the webpage, and sees the options to analyze, summarize, or translate. Clicking one will allow them to input text or urls with options to refine their intentions. They then press a button to analyze their inputs and are returned with understandable and visually appealing results. They can save their results which will be used to recommend articles that may be of potential interest in the future.
@@ -39,7 +39,8 @@ The user signs up, logs into the webpage, and sees the options to analyze, summa
 ## Features
 - Input for text and links
 - Filters for intentions
-- Results page with analysis, summary, or translation
+- Results page with analysis and summary
+- Option to translate the article and its summary
 - Option to see current trending news/topics
 
 ## Languages
