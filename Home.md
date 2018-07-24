@@ -1,4 +1,4 @@
-# Veritas
+# Prestige
 Analyze articles and receive legitimacy reports and succinct summaries.
 
 ## Audience
@@ -23,18 +23,18 @@ The user signs up, logs into the webpage, and sees the options to analyze, summa
 
 ## Routes
 - Index/Home
-  - GET <span></span>www.veritas.com/
+  - GET <span></span>www.prestige.com/
 - Signup
-  - GET <span></span>www.veritas.com/signup
-  - POST <span></span>www.veritas.com/signup
+  - GET <span></span>www.prestige.com/signup
+  - POST <span></span>www.prestige.com/signup
 - Login
-  - GET <span></span>www.veritas.com/login
-  - POST <span></span>www.veritas.com/login
+  - GET <span></span>www.prestige.com/login
+  - POST <span></span>www.prestige.com/login
 - Result
-  - GET <span></span>www.veritas.com/result
-  - POST <span></span>www.veritas.com/results
+  - GET <span></span>www.prestige.com/result
+  - POST <span></span>www.prestige.com/results
 - Past Searches
-  - GET <span></span>www.veritas.com/
+  - GET <span></span>www.prestige.com/past
 
 ## Features
 - Input for text and links
