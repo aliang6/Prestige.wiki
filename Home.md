@@ -37,10 +37,10 @@ The user enters the webpage, and sees the option to enter a website url that lin
 * HTML
 * CSS
 * JavaScript
-* Chart.js
-#### Back-End
-* JavaScript
 * React
+* Chart.js
+* Animate.css
+#### Back-End
 * Node.js
 * Express.js
 * IBM Watson Natural Language Classifier
@@ -73,15 +73,16 @@ The user enters the webpage, and sees the option to enter a website url that lin
   - Saturday July 28, 2018
     - Send url to the back end and receive JSON data
     - Complete the components and their interaction for React
-    - Create charts using Chart.js and other libraries to visually represent analysis and results
   - Sunday
-    - CSS and JavaScript animations
-    - Refine design and complete the front-end
-    - Optimize the web page for mobile devices
+    - Create charts to visually represent analysis and results
 - Week Two
   - Monday July 30, 2018
-    - Upload the page to a web server
+    - Complete charts
+    - Refine design and complete the front-end
   - Tuesday July 31, 2018
+    - CSS and JavaScript animations
+    - Optimize the web page for mobile devices
+    - Upload the page to a web server
   - Wednesday August 1, 2018
   - Thursday August 2, 2018
   - Friday August 3, 2018
