@@ -82,6 +82,7 @@ The user enters the webpage, and sees the option to enter a website url that lin
     - Refining front end design
   - Thursday August 2, 2018
     - Upload the page to Heroku
+    - Completed Version 1.0
   - Friday August 3, 2018
 
 - Week Three
