@@ -39,7 +39,7 @@ The user enters the webpage, and sees the option to enter a website url that lin
 * JavaScript
 * React
 * Chart.js
-* Animate.css
+* SweetAlert2
 #### Back-End
 * Node.js
 * Express.js
@@ -48,10 +48,7 @@ The user enters the webpage, and sees the option to enter a website url that lin
 * Aylien Extract
 * Aylien Summarize
 * Aylien Sentiment
-* To be added: 
-  * IBM Watson Natural Language Understanding
-  * IBM Watson Language Translator
-  * IBM Watson Text to Speech
+* World of Trust
 
 ## Planning
 - Week One
@@ -81,10 +78,10 @@ The user enters the webpage, and sees the option to enter a website url that lin
     - Refine design and complete the front-end
   - Tuesday July 31, 2018
     - CSS and JavaScript animations
-    - Optimize the web page for mobile devices
-    - Upload the page to a web server
   - Wednesday August 1, 2018
+    - Refining front end design
   - Thursday August 2, 2018
+    - Upload the page to Heroku
   - Friday August 3, 2018
 
 - Week Three
