@@ -48,7 +48,7 @@ The user enters the webpage, and sees the option to enter a website url that lin
 * Aylien Extract
 * Aylien Summarize
 * Aylien Sentiment
-* World of Trust
+* Web of Trust
 
 ## Planning
 - Week One
