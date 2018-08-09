@@ -1,5 +1,5 @@
 # Prestige
-Analyze articles for emotion and bias, understand important concepts, and be provided with a succinct summary.
+Test website reputation, analyze author for trustworthiness, understand important concepts, and be provided with a succinct summary.
 
 ## Audience
 Readers who want to be more informed about the legitimacy of an article or who may be unfamiliar with the subject matter. Also useful for writers checking for article bias.
